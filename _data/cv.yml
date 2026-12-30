@@ -1,0 +1,52 @@
+- title: General Information
+  type: map
+  contents:
+    - name: Full Name
+      value: Wenjun Meng
+    - name: Position
+      value: Project Team Leader, Integrated Assessment Modeling
+    - name: Affiliation
+      value: Aerosol Chemistry Department, Max Planck Institute for Chemistry, Mainz, Germany
+
+- title: Education
+  type: time_table
+  contents:
+    - title: Ph.D. in Environmental Geography (with distinction)
+      institution: Peking University
+      year: 2017 – 2022
+    - title: B.Sc. in Environmental Science
+      institution: Peking University
+      year: 2013 – 2017
+
+- title: Academic Experience
+  type: time_table
+  contents:
+    - title: Project Team Leader
+      institution: Max Planck Institute for Chemistry
+      department: Aerosol Chemistry Department
+      year: 2025 – present
+      maindescription: February 2025 – present
+    - title: Postdoctoral Researcher
+      institution: Max Planck Institute for Chemistry
+      department: Minerva Research Group and Aerosol Chemistry Department
+      year: 2022 – 2025
+      maindescription: August 2022 – January 2025
+    - title: Visiting Scholar
+      institution: University of Valladolid
+      department: Group of Energy, Economy and System Dynamics
+      year: 2024
+      maindescription: April – June 2024
+    - title: Visiting Scholar
+      institution: Max Planck Institute for Chemistry
+      department: Atmospheric Chemistry Department
+      year: 2021 – 2022
+      maindescription: March 2021 – February 2022
+    - title: Participant, Young Scientists Summer Program
+      institution: International Institute for Applied Systems Analysis (IIASA)
+      year: 2021
+      maindescription: June – August 2021
+    - title: Visiting Scholar
+      institution: Georgia Institute of Technology
+      department: School of Civil and Environmental Engineering
+      year: 2016 – 2017
+      maindescription: August 2016 – January 2017
