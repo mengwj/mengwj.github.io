@@ -49,4 +49,5 @@ jobs:
         with:
           fail: true
           # removed md files that include liquid tags, and the theme's docs and example content
-          args: --user-agent 'curl/7.54' --exclude-path README.md --exclude-path FAQ.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts --exclude-path _projects --verbose --no-progress './**/*.md' './**/*.html'
+          # '%7B%7B' is '{{': skips liquid links, which only work after the build (broken-links-site.yml checks them)
+          args: --user-agent 'curl/7.54' --exclude-path README.md --exclude-path FAQ.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts --exclude-path _projects --exclude '%7B%7B' --verbose --no-progress './**/*.md' './**/*.html'
